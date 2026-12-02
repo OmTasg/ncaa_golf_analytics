@@ -29,3 +29,5 @@ pip install -r requirements.txt
 python3 model_ratings.py
 python3 portal_screener.py
 python3 match_play_sim.py
+
+Built for GT athletics
